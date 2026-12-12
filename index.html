@@ -1089,7 +1089,7 @@ footer {
 <header class="topbar">
   <div class="wrap topbar-inner">
     <a class="brand" href="#top"><span class="logo">W</span><span>WeFi-harness</span></a>
-    <span class="ver" data-version>v0.2.10</span>
+    <span class="ver" data-version>v0.3.4</span>
     <a class="link hide-sm" href="https://github.com/WeFi-Harness/WeFi-harness">GitHub</a>
     <a class="link hide-sm" href="https://github.com/WeFi-Harness/WeFi-harness/blob/main/CHANGELOG.md">更新日志</a>
     <a class="link" href="#install">接入业务仓库</a>
@@ -1138,7 +1138,7 @@ footer {
 
 <section class="hero" id="overview">
   <div class="badges">
-    <span class="pill ok" data-version>v0.2.10</span>
+    <span class="pill ok" data-version>v0.3.4</span>
     <span class="pill">Node ≥ 18</span>
     <span class="pill">零运行时依赖</span>
     <span class="pill">10 个 Skill</span>
@@ -1288,8 +1288,8 @@ footer {
     <table>
       <thead><tr><th>什么时候需要</th><th>装什么</th><th>方法</th></tr></thead>
       <tbody>
-        <tr><td>前端项目，要做浏览器验证</td><td><code>Playwright MCP</code></td><td><code>references/tools.md</code> 的「浏览器」节</td></tr>
-        <tr><td><code>tracker.type</code> 是 <code>issuehub</code></td><td><code>IssueHub MCP</code></td><td><code>references/tracker.md</code> 的「安装」节</td></tr>
+        <tr><td>前端项目，要做浏览器验证</td><td><code>Playwright MCP</code></td><td><code>practices/tools.md</code> 的「浏览器」节</td></tr>
+        <tr><td><code>tracker.type</code> 是 <code>issuehub</code></td><td><code>IssueHub MCP</code></td><td><code>practices/tracker.md</code> 的「安装」节</td></tr>
         <tr><td><code>tracker.type</code> 是 <code>github</code></td><td><code>gh</code></td><td>安装后运行 <code>gh auth login</code></td></tr>
       </tbody>
     </table>
@@ -1502,7 +1502,7 @@ footer {
   </div>
 
   <p>
-    <code>SKILL.md</code> 本身很短，10 个加起来 469 行。具体步骤放在各自的 <code>references/</code> 里，
+    <code>SKILL.md</code> 本身很短，10 个加起来 469 行。具体步骤放在各自的 <code>practices/</code> 里，
     Skill 用到才读。这样常驻上下文的只有路由卡，流程细节不占地方。
   </p>
 
@@ -1546,7 +1546,7 @@ footer {
         <line x1="440" y1="106" x2="440" y2="126" stroke="currentColor" stroke-opacity=".22" marker-end="url(#ar)"/>
         <rect x="240" y="130" width="400" height="42" rx="7" fill="currentColor" fill-opacity=".045" stroke="currentColor" stroke-opacity=".3"/>
         <text x="440" y="149" text-anchor="middle" font-size="12" font-weight="600">路由卡：请求 → 模式 → Skill</text>
-        <text x="440" y="164" text-anchor="middle" font-size="10.5" fill-opacity=".5">hooks/router-card.md · references/routing.md</text>
+        <text x="440" y="164" text-anchor="middle" font-size="10.5" fill-opacity=".5">hooks/router-card.md · practices/routing.md</text>
 
         <line x1="440" y1="172" x2="440" y2="192" stroke="currentColor" stroke-opacity=".22" marker-end="url(#ar)"/>
         <rect x="60" y="196" width="760" height="58" rx="7" fill="currentColor" fill-opacity=".045" stroke="currentColor" stroke-opacity=".3"/>
@@ -1563,7 +1563,7 @@ footer {
         <line x1="440" y1="320" x2="440" y2="338" stroke="currentColor" stroke-opacity=".22" marker-end="url(#ar)"/>
         <rect x="60" y="342" width="760" height="32" rx="7" fill="none" stroke="currentColor" stroke-opacity=".18"/>
         <text x="76" y="363" font-size="11.5" font-weight="600">数据层</text>
-        <text x="152" y="363" font-size="11" fill-opacity=".6">wefi.mjs（CLI，2672 行）· references/rules/（7 个规则文件）· .wefi/（项目知识库）</text>
+        <text x="152" y="363" font-size="11" fill-opacity=".6">wefi.mjs（CLI，2672 行）· practices/rules/（7 个规则文件）· .wefi/（项目知识库）</text>
       </g>
     </svg>
   </div>
@@ -1608,7 +1608,7 @@ footer {
     搜不到才回去看总入口。
   </p>
   <p>
-    这条写在 <code>references/context-loading.md</code>，不是建议，是硬约束。多读进来的东西
+    这条写在 <code>practices/context-loading.md</code>，不是建议，是硬约束。多读进来的东西
     会把当前任务真正需要的挤出去。
   </p>
 
@@ -1642,12 +1642,12 @@ footer {
       <span class="ln o">&nbsp;&nbsp;├─ 构建并测试</span>
       <span class="ln o">&nbsp;&nbsp;├─ 提交版本号</span>
       <span class="ln o">&nbsp;&nbsp;├─ 在后面做一个只含运行文件的提交</span>
-      <span class="ln o">&nbsp;&nbsp;└─ 打 tag <span data-version>v0.2.10</span>，推送</span>
+      <span class="ln o">&nbsp;&nbsp;└─ 打 tag <span data-version>v0.3.4</span>，推送</span>
       <span class="ln dim"># 每个开发者，第二天第一次使用</span>
       <span class="ln o">SessionStart Hook，或 wefi status</span>
       <span class="ln o">&nbsp;&nbsp;├─ git fetch</span>
       <span class="ln o">&nbsp;&nbsp;├─ 切到最新的 tag</span>
-      <span class="ln o">&nbsp;&nbsp;└─ AI 在回复中说一行「WeFi 已更新到 <span data-version>0.2.10</span>：…」</span>
+      <span class="ln o">&nbsp;&nbsp;└─ AI 在回复中说一行「WeFi 已更新到 <span data-version>0.3.4</span>：…」</span>
     </div>
   </div>
 
@@ -1770,7 +1770,7 @@ footer {
     <table>
       <thead><tr><th>技术栈</th><th>档案</th><th>规则</th></tr></thead>
       <tbody>
-        <tr><td>前端</td><td><code>profile-frontend.md</code></td><td><code>references/rules/frontend/</code>：ui-design、react、frontend、ui-text、typescript</td></tr>
+        <tr><td>前端</td><td><code>profile-frontend.md</code></td><td><code>practices/rules/frontend/</code>：ui-design、react、frontend、ui-text、typescript</td></tr>
         <tr><td>后端</td><td colspan="2">设计中，见 <code>docs/multi-stack-design.md</code></td></tr>
       </tbody>
     </table>
@@ -1832,8 +1832,8 @@ footer {
       <tbody>
         <tr><td>这次对话不想用 WeFi</td><td>输入 <code>/wefi off</code>。只对本对话有效，<code>/wefi on</code> 恢复</td></tr>
         <tr><td>AI 选的流程不对</td><td>说「直接改」「走方案」，或 <code>/wefi &lt;模式&gt; &lt;轨道&gt;</code></td></tr>
-        <tr><td>AI 说没有 IssueHub MCP</td><td>按 <code>references/tracker.md</code> 的「安装」节安装，重启工具。也可以把 issue 内容贴进对话</td></tr>
-        <tr><td>汇报写「跳过：浏览器验证」</td><td>你的工具没有浏览器 MCP。按 <code>references/tools.md</code> 的「浏览器」节安装 Playwright MCP</td></tr>
+        <tr><td>AI 说没有 IssueHub MCP</td><td>按 <code>practices/tracker.md</code> 的「安装」节安装，重启工具。也可以把 issue 内容贴进对话</td></tr>
+        <tr><td>汇报写「跳过：浏览器验证」</td><td>你的工具没有浏览器 MCP。按 <code>practices/tools.md</code> 的「浏览器」节安装 Playwright MCP</td></tr>
         <tr><td>门禁写「依赖没有安装」</td><td>按输出运行安装命令，例如 <code>npm ci</code></td></tr>
         <tr><td>状态第一行写「失败：本项目要求 WeFi ≥ x」</td><td>运行 <code>node .wefi/bootstrap.mjs</code>，按输出处理。常见原因：没有本仓库的读权限、离线</td></tr>
         <tr><td>想马上用新版本</td><td>输入 <code>/wefi update</code>，或运行 <code>node .wefi/harness/wefi.mjs update</code></td></tr>
@@ -1872,10 +1872,10 @@ footer {
     <table>
       <thead><tr><th>想改的东西</th><th>文件</th></tr></thead>
       <tbody>
-        <tr><td>所有项目共用、与技术栈无关的规则</td><td><code>references/rules/*.md</code></td></tr>
-        <tr><td>一个技术栈的规则</td><td><code>references/rules/&lt;技术栈&gt;/*.md</code></td></tr>
-        <tr><td>一个技术栈的流程内容</td><td><code>references/profile-&lt;技术栈&gt;.md</code></td></tr>
-        <tr><td>路由：什么请求进哪个 Skill</td><td>各 Skill 的 <code>description</code>、<code>hooks/router-card.md</code>、<code>references/routing.md</code></td></tr>
+        <tr><td>所有项目共用、与技术栈无关的规则</td><td><code>practices/rules/*.md</code></td></tr>
+        <tr><td>一个技术栈的规则</td><td><code>practices/rules/&lt;技术栈&gt;/*.md</code></td></tr>
+        <tr><td>一个技术栈的流程内容</td><td><code>practices/profile-&lt;技术栈&gt;.md</code></td></tr>
+        <tr><td>路由：什么请求进哪个 Skill</td><td>各 Skill 的 <code>description</code>、<code>hooks/router-card.md</code>、<code>practices/routing.md</code></td></tr>
         <tr><td>quick 轨道的步骤</td><td><code>skills/wefi-feature/references/quick.md</code></td></tr>
         <tr><td>门禁检查</td><td><code>skills/wefi-verify/references/gate.md</code>、<code>wefi.mjs</code> 的 <code>cmdGate</code></td></tr>
         <tr><td>项目接入时生成的初稿</td><td><code>templates/wefi/</code>、<code>skills/wefi-onboard/</code></td></tr>
@@ -1886,7 +1886,7 @@ footer {
 
   <h3><span class="idx">15.2</span>PR 要求</h3>
   <ul>
-    <li>中文文字按 <code>references/style.md</code> 写。</li>
+    <li>中文文字按 <code>practices/style.md</code> 写。</li>
     <li><code>npm run build</code> 和 <code>npm test</code> 必须通过。CI 会运行它们。</li>
     <li>改了路由时，在 PR 中写出用 Claude Code 和 Codex 各试了哪些请求、结果是什么。</li>
     <li>在 <code>CHANGELOG.md</code> 的「未发布」节写本次改动。</li>
@@ -1896,13 +1896,13 @@ footer {
 <section id="roadmap">
   <p class="kicker">16 · 参与</p>
   <h2>路线图与现状</h2>
-  <p class="lede">当前版本 <span data-version>v0.2.10</span>。下面是从更新日志里挑的几个关键节点。</p>
+  <p class="lede">当前版本 <span data-version>v0.3.4</span>。下面是从更新日志里挑的几个关键节点。</p>
 
   <ul class="versions">
     <li><span class="vnum">v0.2.9</span><span class="vbody"><strong>方案带出处</strong> — 写方案时，关键结论写出处；评审打开出处核对，设计建立在错误现状上的方案不能通过。</span></li>
     <li><span class="vnum">v0.2.7</span><span class="vbody"><strong>业务知识</strong> — 几个仓库共用一份从 FSD 生成的知识，需求评估和写方案时必读。</span></li>
     <li><span class="vnum">v0.2.3</span><span class="vbody"><strong>需求评估</strong> — 问「能开工吗」时给出结论和最多 5 条待确认，写进变更目录。</span></li>
-    <li><span class="vnum">v0.2.1</span><span class="vbody"><strong>精简发布</strong> — 发布 tag 只含运行文件，团队规则移到 <code>references/rules</code>。</span></li>
+    <li><span class="vnum">v0.2.1</span><span class="vbody"><strong>精简发布</strong> — 发布 tag 只含运行文件，团队规则移到 <code>practices/rules</code>。</span></li>
     <li><span class="vnum">v0.2.0</span><span class="vbody"><strong>集中管理</strong> — 框架改为每人本地的 git clone，每天自动更新。</span></li>
     <li><span class="vnum">v0.1.0</span><span class="vbody"><strong>首个版本</strong> — 前端 MVP：两档轨道、门禁、子 Agent 审查、变更目录。</span></li>
   </ul>
@@ -1913,7 +1913,7 @@ footer {
       <span class="tag">现在</span>
       <h3>已支持</h3>
       <p>前端技术栈的档案和规则；Claude Code、Codex 完整支持；Cursor 实验性；Windows 可用。</p>
-      <div class="foot" data-version>v0.2.10</div>
+      <div class="foot" data-version>v0.3.4</div>
     </div>
     <div class="card">
       <span class="tag">尚未</span>
